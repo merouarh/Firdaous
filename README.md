@@ -16,7 +16,8 @@ canonical URLs, hreflang, the sitemap and social previews depend on it.
 ## Online version
 
 Every push to `main` publishes the site at https://merouarh.github.io/Firdaous/ (`.github/workflows/pages.yml`).
-In the repository settings, **Pages → Source** must be **GitHub Actions**.
+In the repository settings, **Pages → Source** is best set to **GitHub Actions**: otherwise GitHub
+briefly publishes this README on each push before the site replaces it.
 `npm run build:pages` makes the same static files locally, in `out/`.
 
 ## Where to change things
