@@ -1,0 +1,13 @@
+import type { SiteContent } from "../types";
+
+export const body: SiteContent["body"] = {
+  neck: { name: "Neck", complaints: ["Stiffness on waking", "Tension after a day at a screen", "Difficulty turning the head"], note: "Neck pain after an impact, or with tingling, should be seen by a doctor first.", services: ["kinesitherapie", "osteopathie", "massage-curatif"] },
+  shoulder: { name: "Shoulder", complaints: ["Difficulty lifting the arm", "Pain at night when lying on the side", "Stiffness after immobilisation"], note: "The assessment covers the shoulder as well as the neck and upper back.", services: ["kinesitherapie", "reeducation-sportive", "massage-curatif"] },
+  back: { name: "Back", complaints: ["Lower back pain", "Stiffness after sitting for a long time", "Difficulty bending or carrying"], note: "Loss of strength in a leg or trouble urinating along with back pain needs urgent medical advice.", services: ["kinesitherapie", "osteopathie", "massage-curatif"] },
+  elbow: { name: "Elbow", complaints: ["Pain when gripping or lifting", "Discomfort from repeated movements", "Difficulty straightening the arm fully"], note: "The practitioner also looks at how you move at work or in sport.", services: ["kinesitherapie", "reeducation-sportive"] },
+  wrist: { name: "Wrist", complaints: ["Stiffness after a cast", "Discomfort when leaning on the hand", "Tiredness after repeated movements"], note: "After a fall, a medical opinion is needed to rule out a fracture.", services: ["kinesitherapie", "reeducation-rhumatismale-neurologique"] },
+  hip: { name: "Hip", complaints: ["Discomfort when walking or climbing stairs", "Stiffness when getting up from a chair", "Recovery after surgery"], note: "Walking and balance are part of the assessment.", services: ["kinesitherapie", "reeducation-rhumatismale-neurologique"] },
+  knee: { name: "Knee", complaints: ["Pain on the stairs", "A feeling of instability", "Stiffness after surgery or an injury"], note: "A very swollen or locked knee after an impact should be seen by a doctor quickly.", services: ["kinesitherapie", "reeducation-sportive", "reeducation-rhumatismale-neurologique"] },
+  ankle: { name: "Ankle", complaints: ["After-effects of a sprain", "A feeling that the ankle gives way", "Stiffness when starting to walk"], note: "Balance work often plays an important part.", services: ["kinesitherapie", "reeducation-sportive"] },
+  foot: { name: "Foot", complaints: ["Pain under the foot with the first steps", "Discomfort when standing for a long time", "Discomfort while running or walking"], note: "Bring the shoes you wear most often: the way they wear down gives useful clues.", services: ["kinesitherapie", "reeducation-sportive"] },
+};

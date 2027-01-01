@@ -1,0 +1,364 @@
+{
+  "common": {
+    "brand": "Cabinet El-Firdaous",
+    "tagline": "Physiotherapy and rehabilitation",
+    "city": "Chlef, Algeria",
+    "skip": "Skip to content",
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "logoAlt": "Cabinet El-Firdaous logo",
+    "close": "Close",
+    "address": "Cité Bensouna, next to Hôpital des Sœurs Bedj, Chlef"
+  },
+  "cta": {
+    "whatsapp": "Book an appointment on WhatsApp",
+    "message": "Hello, I would like to book an appointment at Cabinet El-Firdaous. Could you please let me know the available times?",
+    "newTab": "(opens in a new tab)",
+    "services": "Explore our care",
+    "call": "Call now",
+    "directions": "See our location",
+    "about": "Discover the clinic",
+    "facebook": "Visit the Facebook page"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "allServices": "All services",
+    "team": "Team",
+    "tips": "Tips & Exercises",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "open": "Open menu",
+    "close": "Close menu"
+  },
+  "settings": {
+    "language": "Change language",
+    "toDark": "Switch to dark mode",
+    "toLight": "Switch to light mode"
+  },
+  "schedule": {
+    "title": "Separate days for women and men",
+    "text": "The clinic sees women and men on different days. Check the day before you travel.",
+    "sat": "Saturday",
+    "sun": "Sunday",
+    "mon": "Monday",
+    "tue": "Tuesday",
+    "wed": "Wednesday",
+    "thu": "Thursday",
+    "fri": "Friday",
+    "women": "Women only",
+    "men": "Men only",
+    "closed": "Closed",
+    "today": "Today",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "hours": "Opening hours",
+    "womenDays": "Women’s days: Saturday, Monday, Wednesday",
+    "menDays": "Men’s days: Sunday, Tuesday, Thursday",
+    "fridayClosed": "Friday: closed"
+  },
+  "hero": {
+    "line1": "Regain your mobility.",
+    "line2": "Reclaim your freedom.",
+    "text": "Your well-being and mobility are at the heart of our commitment. Discover personalised physiotherapy, osteopathy and rehabilitation care in Chlef.",
+    "imageAlt": "A physiotherapist moves the leg of a patient lying on a treatment table",
+    "panel": "Our care"
+  },
+  "intro": {
+    "title": "Your health deserves particular attention.",
+    "p1": "At Cabinet El-Firdaous, care always starts with listening. We take the time to understand what bothers you and what you would like to be able to do again.",
+    "p2": "Physiotherapy, osteopathy, rehabilitation and therapeutic massage: the approach is chosen for your situation, then adjusted from session to session.",
+    "h1": "An assessment before any care",
+    "h2": "Techniques explained and adapted",
+    "h3": "Follow-up on your progress",
+    "imageAlt": "A practitioner supports a patient through a side stretch"
+  },
+  "bodyMap": {
+    "title": "Where does it hurt?",
+    "text": "Tap an area of the body to see common complaints and the clinic’s care that may relate to it.",
+    "zones": "Body areas",
+    "complaints": "Often described as",
+    "services": "Related care",
+    "disclaimer": "This information is general and is not a diagnosis."
+  },
+  "specialties": {
+    "title": "Our specialties",
+    "text": "Six types of care, one principle: start from what you need.",
+    "all": "See all services"
+  },
+  "approach": {
+    "title": "Your care journey",
+    "text": "Four stages, from first meeting to follow-up.",
+    "s1": {
+      "title": "Assessment",
+      "text": "A conversation and a look at how you move, to understand your situation."
+    },
+    "s2": {
+      "title": "Treatment plan",
+      "text": "Goals set with you and a suitable pace of sessions."
+    },
+    "s3": {
+      "title": "Rehabilitation",
+      "text": "Supervised sessions that progress with your abilities."
+    },
+    "s4": {
+      "title": "Follow-up",
+      "text": "Regular reviews to measure progress and adjust what comes next."
+    }
+  },
+  "why": {
+    "title": "Why choose Cabinet El‑Firdaous?",
+    "r1": {
+      "title": "Personal care",
+      "text": "Each session takes account of how you are that day and of your goals."
+    },
+    "r2": {
+      "title": "Professional physiotherapy",
+      "text": "You are cared for by massage and physiotherapy practitioners."
+    },
+    "r3": {
+      "title": "Several specialties in one place",
+      "text": "From sport to neurological conditions, and massage too."
+    },
+    "r4": {
+      "title": "Separate days",
+      "text": "Some days are reserved for women, others for men."
+    },
+    "r5": {
+      "title": "A welcoming setting",
+      "text": "A place where we take the time to receive you and explain."
+    },
+    "r6": {
+      "title": "Easy to reach in Chlef",
+      "text": "Cité Bensouna, right next to Hôpital des Sœurs Bedj."
+    }
+  },
+  "team": {
+    "title": "The team by your side",
+    "text": "Two massage and physiotherapy practitioners see patients at the clinic.",
+    "photoSoon": "Portrait coming soon",
+    "link": "Meet the team",
+    "moussa": {
+      "name": "EL-ABASSI Moussa",
+      "role": "Massage and physiotherapy practitioner",
+      "bio": "Sees patients at Cabinet El-Firdaous for assessment, care and rehabilitation follow-up."
+    },
+    "khadidja": {
+      "name": "SEHOUADJ Khadidja",
+      "role": "Massage and physiotherapy practitioner",
+      "bio": "Sees patients at Cabinet El-Firdaous for assessment, care and rehabilitation follow-up."
+    }
+  },
+  "gallery": {
+    "title": "Inside the clinic",
+    "text": "Photos of the clinic will be published here soon. These illustrations show which spaces will be presented.",
+    "textReady": "Discover the spaces where we see you.",
+    "photoSoon": "Photo coming soon",
+    "view": "Enlarge",
+    "prev": "Previous image",
+    "next": "Next image",
+    "reception": {
+      "title": "Reception",
+      "text": "Where the team welcomes you."
+    },
+    "treatment": {
+      "title": "Treatment space",
+      "text": "The session rooms."
+    },
+    "equipment": {
+      "title": "Rehabilitation equipment",
+      "text": "The space dedicated to movement."
+    },
+    "care": {
+      "title": "Patient care",
+      "text": "Working with patients."
+    }
+  },
+  "testimonials": {
+    "title": "In our patients’ words",
+    "emptyTitle": "Your review could be the first published here.",
+    "emptyText": "We only publish genuine reviews, with the patient’s consent. Have you been treated at the clinic? Share your experience on our Facebook page."
+  },
+  "faqSection": {
+    "title": "Your questions, answered",
+    "text": "What to know before your first visit.",
+    "all": "See all questions",
+    "search": "Search for a question",
+    "placeholder": "e.g. prescription, hours, clothes",
+    "results": "{count, plural, =0 {No questions found} one {# question} other {# questions}}",
+    "empty": "No question matches. Try another word or message the clinic on WhatsApp.",
+    "clear": "Clear search",
+    "allCategories": "All",
+    "appointments": "Appointments and hours",
+    "sessions": "How sessions work",
+    "practical": "Practical information"
+  },
+  "final": {
+    "title": "Your mobility starts here.",
+    "text": "Get in touch with our team and discover care suited to your needs.",
+    "note": "The team confirms the appointment when they reply to your message."
+  },
+  "footer": {
+    "about": "Physiotherapy, osteopathy, rehabilitation and therapeutic massage in Chlef.",
+    "navigation": "Navigation",
+    "services": "Services",
+    "contact": "Contact",
+    "language": "Language",
+    "legal": "Legal information",
+    "privacy": "Privacy policy",
+    "notice": "Legal notice",
+    "cookies": "Cookie policy",
+    "terms": "Terms of use",
+    "photos": "Illustrative photographs. They do not show the clinic.",
+    "rights": "© {year} Cabinet El-Firdaous"
+  },
+  "about": {
+    "title": "A clinic centred on movement",
+    "lead": "In Chlef, Cabinet El-Firdaous welcomes people who want to move more easily after pain, an injury or an illness.",
+    "imageAlt": "A physiotherapist examines a patient’s upper back",
+    "missionTitle": "Our mission",
+    "mission": "To help each patient return to the movements that matter to them, with suitable care and clear explanations.",
+    "valuesTitle": "What guides our work",
+    "v1": {
+      "title": "Listen",
+      "text": "Your account is the starting point for care."
+    },
+    "v2": {
+      "title": "Explain",
+      "text": "You know what is being done, and why."
+    },
+    "v3": {
+      "title": "Respect",
+      "text": "Your privacy, pace and limits are taken into account."
+    },
+    "v4": {
+      "title": "Stay honest",
+      "text": "We do not promise results. We refer you to a doctor when needed."
+    },
+    "philosophyTitle": "How we approach care",
+    "philosophy1": "Care is more than a technique. The same pain is experienced differently depending on a person’s job, age and habits. This is why the assessment is central.",
+    "philosophy2": "Manual work and movement complement each other. Gradually, you also learn to look after the sensitive area between sessions.",
+    "philosophyAlt": "A practitioner supports the movement of a patient’s arm",
+    "environmentTitle": "A professional and respectful setting",
+    "environment": "For everyone’s comfort, women and men are seen on different days. Sessions take place in a space dedicated to care."
+  },
+  "servicesPage": {
+    "title": "Care that helps you move better",
+    "lead": "Discover the specialties of Cabinet El-Firdaous. If you are unsure, write to us and the team will guide you."
+  },
+  "servicePage": {
+    "needs": "When should you come?",
+    "needsNote": "This list is a guide. Only an assessment can show whether this care is right for you.",
+    "objectives": "Aims of the care",
+    "session": "What happens in a session?",
+    "techniques": "Which techniques are used?",
+    "techniquesText": "They are chosen after the assessment and explained before they are applied. If you have a question about a specific technique, contact the clinic.",
+    "faq": "Questions about this care",
+    "related": "Other care at the clinic"
+  },
+  "teamPage": {
+    "title": "The clinic’s practitioners",
+    "lead": "Meet the massage and physiotherapy practitioners who will see you.",
+    "scheduleNote": "To find out which practitioner will see you, ask when you request your appointment."
+  },
+  "tipsPage": {
+    "title": "Tips and exercises",
+    "lead": "Simple guidance to understand your body and move in daily life.",
+    "disclaimer": "This advice is general. It does not replace a diagnosis or an individual rehabilitation programme. If you are in pain, seek professional advice.",
+    "read": "Read the article",
+    "related": "Read next",
+    "service": "Related care",
+    "back": "All tips"
+  },
+  "faqPage": {
+    "title": "Frequently asked questions",
+    "lead": "Search for a question or browse by topic."
+  },
+  "contactPage": {
+    "title": "Contact the clinic",
+    "lead": "WhatsApp is the simplest way to request an appointment. You can also call or visit the clinic.",
+    "phones": "Telephone",
+    "whatsappNumber": "Telephone and WhatsApp",
+    "address": "Address",
+    "map": "How to find us",
+    "mapText": "The map is provided by Google and may set cookies.",
+    "mapShow": "Show the map",
+    "mapTitle": "Google Maps view of Cabinet El-Firdaous in Chlef",
+    "social": "Facebook"
+  },
+  "contactForm": {
+    "title": "Have a question?",
+    "text": "This form prepares a WhatsApp message that you can read over before sending. For an appointment, use the dedicated button instead.",
+    "name": "Your name",
+    "subject": "Subject",
+    "subjects": {
+      "services": "Question about care",
+      "hours": "Opening hours and access",
+      "documents": "Documents to bring",
+      "other": "Another question"
+    },
+    "message": "Your message",
+    "privacy": "Please leave out medical details. This site does not store any data.",
+    "submit": "Continue on WhatsApp",
+    "errorName": "Enter your name.",
+    "errorMessage": "Write your question (at least 10 characters).",
+    "opened": "WhatsApp opened in a new tab. Send the message there so that it reaches the clinic.",
+    "template": "Hello, my name is {name}.\nSubject: {subject}\n\n{message}"
+  },
+  "consent": {
+    "title": "Your cookie preferences",
+    "text": "Necessary items remember your choices. The Google map and audience measurement stay off without your consent.",
+    "accept": "Accept all",
+    "reject": "Reject optional cookies",
+    "customize": "Customize",
+    "save": "Save my choices",
+    "policy": "Cookie policy",
+    "necessary": "Necessary",
+    "necessaryText": "Theme and cookie choice. Always on.",
+    "map": "Google Maps",
+    "mapText": "Shows the map on the Contact page.",
+    "analytics": "Audience measurement",
+    "analyticsText": "Counts visits, if the clinic has enabled the tool.",
+    "manage": "Manage cookies"
+  },
+  "legalPage": {
+    "toConfirm": "To complete before publication"
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "text": "The address may be wrong or the page may have moved.",
+    "home": "Back to home"
+  },
+  "meta": {
+    "home": {
+      "title": "Physiotherapist in Chlef | Cabinet El-Firdaous",
+      "description": "Physiotherapy clinic in Chlef, Algeria: osteopathy, functional rehabilitation and therapeutic massage. Separate days for women and men. Book on WhatsApp."
+    },
+    "about": {
+      "title": "About the clinic",
+      "description": "Discover Cabinet El-Firdaous in Chlef: our mission, how we approach care and a respectful setting, with separate days for women and men."
+    },
+    "services": {
+      "title": "Physiotherapy and rehabilitation services in Chlef",
+      "description": "Physiotherapy, osteopathy, sports rehabilitation, massage, rheumatic and neurological rehabilitation at Cabinet El-Firdaous in Chlef."
+    },
+    "team": {
+      "title": "Our physiotherapists in Chlef",
+      "description": "EL-ABASSI Moussa and SEHOUADJ Khadidja, massage and physiotherapy practitioners at Cabinet El-Firdaous, Cité Bensouna, Chlef."
+    },
+    "tips": {
+      "title": "Tips and exercises",
+      "description": "Posture, back, mobility, sports recovery and stretching: guidance from Cabinet El-Firdaous to help you move better every day."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "description": "Appointments, prescriptions, first session, clothing, women’s and men’s days: answers from Cabinet El-Firdaous physiotherapy clinic in Chlef."
+    },
+    "contact": {
+      "title": "Contact, hours and location",
+      "description": "Contact Cabinet El-Firdaous in Chlef: 0554 16 79 02, WhatsApp, Cité Bensouna near Hôpital des Sœurs Bedj. Open Saturday to Thursday."
+    }
+  }
+}

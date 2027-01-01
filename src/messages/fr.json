@@ -1,0 +1,364 @@
+{
+  "common": {
+    "brand": "Cabinet El-Firdaous",
+    "tagline": "Rééducation fonctionnelle et kinésithérapie",
+    "city": "Chlef, Algérie",
+    "skip": "Aller au contenu",
+    "home": "Accueil",
+    "breadcrumb": "Fil d’Ariane",
+    "logoAlt": "Logo du Cabinet El-Firdaous",
+    "close": "Fermer",
+    "address": "Cité Bensouna, à côté de l’Hôpital des Sœurs Bedj, Chlef"
+  },
+  "cta": {
+    "whatsapp": "Prendre rendez-vous sur WhatsApp",
+    "message": "Bonjour, je souhaite prendre un rendez-vous au Cabinet El-Firdaous. Pourriez-vous m'indiquer les disponibilités ?",
+    "newTab": "(ouvre un nouvel onglet)",
+    "services": "Découvrir nos soins",
+    "call": "Appeler maintenant",
+    "directions": "Voir notre localisation",
+    "about": "Découvrir le cabinet",
+    "facebook": "Voir la page Facebook"
+  },
+  "nav": {
+    "label": "Navigation principale",
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "allServices": "Tous les services",
+    "team": "Équipe",
+    "tips": "Conseils & Exercices",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu"
+  },
+  "settings": {
+    "language": "Changer de langue",
+    "toDark": "Passer en mode sombre",
+    "toLight": "Passer en mode clair"
+  },
+  "schedule": {
+    "title": "Des journées dédiées aux femmes et aux hommes",
+    "text": "Le cabinet reçoit les femmes et les hommes des jours différents. Vérifiez le jour avant de vous déplacer.",
+    "sat": "Samedi",
+    "sun": "Dimanche",
+    "mon": "Lundi",
+    "tue": "Mardi",
+    "wed": "Mercredi",
+    "thu": "Jeudi",
+    "fri": "Vendredi",
+    "women": "Femmes uniquement",
+    "men": "Hommes uniquement",
+    "closed": "Fermé",
+    "today": "Aujourd’hui",
+    "morning": "Matin",
+    "afternoon": "Après-midi",
+    "hours": "Horaires d’ouverture",
+    "womenDays": "Journées femmes : samedi, lundi, mercredi",
+    "menDays": "Journées hommes : dimanche, mardi, jeudi",
+    "fridayClosed": "Vendredi : fermé"
+  },
+  "hero": {
+    "line1": "Retrouvez votre mobilité.",
+    "line2": "Reprenez votre liberté.",
+    "text": "Votre bien-être et votre mobilité au cœur de notre engagement. Découvrez une prise en charge personnalisée en kinésithérapie, ostéopathie et rééducation à Chlef.",
+    "imageAlt": "Un kinésithérapeute mobilise la jambe d’un patient allongé sur une table de soins",
+    "panel": "Nos soins"
+  },
+  "intro": {
+    "title": "Votre santé mérite une attention particulière.",
+    "p1": "Au Cabinet El-Firdaous, chaque prise en charge commence par une écoute. Nous prenons le temps de comprendre ce qui vous gêne et ce que vous souhaitez pouvoir refaire.",
+    "p2": "Kinésithérapie, ostéopathie, rééducation et massage thérapeutique : l’approche est choisie en fonction de votre situation, puis ajustée au fil des séances.",
+    "h1": "Une évaluation avant tout soin",
+    "h2": "Des gestes expliqués et adaptés",
+    "h3": "Un suivi de vos progrès",
+    "imageAlt": "Une praticienne accompagne une patiente dans un étirement latéral"
+  },
+  "bodyMap": {
+    "title": "Où avez‑vous mal ?",
+    "text": "Touchez une zone du corps pour voir les gênes fréquentes et les soins du cabinet qui peuvent s’y rapporter.",
+    "zones": "Zones du corps",
+    "complaints": "Gênes souvent décrites",
+    "services": "Soins en rapport",
+    "disclaimer": "Ces informations sont générales et ne constituent pas un diagnostic."
+  },
+  "specialties": {
+    "title": "Nos spécialités",
+    "text": "Six soins, une même exigence : partir de votre besoin.",
+    "all": "Voir tous les services"
+  },
+  "approach": {
+    "title": "Votre parcours de soins",
+    "text": "Quatre étapes, de la première rencontre au suivi.",
+    "s1": {
+      "title": "Évaluation",
+      "text": "Un échange et un examen de vos mouvements pour comprendre votre situation."
+    },
+    "s2": {
+      "title": "Plan de soins",
+      "text": "Des objectifs définis avec vous et un rythme de séances adapté."
+    },
+    "s3": {
+      "title": "Rééducation",
+      "text": "Des séances encadrées, qui progressent avec vos capacités."
+    },
+    "s4": {
+      "title": "Suivi",
+      "text": "Des points réguliers pour mesurer l’évolution et ajuster la suite."
+    }
+  },
+  "why": {
+    "title": "Pourquoi choisir Cabinet El‑Firdaous ?",
+    "r1": {
+      "title": "Une prise en charge personnelle",
+      "text": "Chaque séance tient compte de votre état du jour et de vos objectifs."
+    },
+    "r2": {
+      "title": "Des soins de kinésithérapie professionnels",
+      "text": "Vous êtes suivi par des masseurs-kinésithérapeutes."
+    },
+    "r3": {
+      "title": "Plusieurs spécialités au même endroit",
+      "text": "Du sport aux pathologies neurologiques, en passant par le massage."
+    },
+    "r4": {
+      "title": "Des journées séparées",
+      "text": "Des jours réservés aux femmes, d’autres réservés aux hommes."
+    },
+    "r5": {
+      "title": "Un cadre accueillant",
+      "text": "Un lieu où l’on prend le temps de vous recevoir et de vous expliquer."
+    },
+    "r6": {
+      "title": "Un accès facile à Chlef",
+      "text": "Cité Bensouna, juste à côté de l’Hôpital des Sœurs Bedj."
+    }
+  },
+  "team": {
+    "title": "L’équipe qui vous accompagne",
+    "text": "Deux masseurs-kinésithérapeutes vous reçoivent au cabinet.",
+    "photoSoon": "Portrait à venir",
+    "link": "Voir l’équipe",
+    "moussa": {
+      "name": "EL-ABASSI Moussa",
+      "role": "Masseur Kinésithérapeute",
+      "bio": "Il reçoit les patients au Cabinet El-Firdaous pour l’évaluation, les soins et le suivi de leur rééducation."
+    },
+    "khadidja": {
+      "name": "SEHOUADJ Khadidja",
+      "role": "Masseur Kinésithérapeute",
+      "bio": "Elle reçoit les patients au Cabinet El-Firdaous pour l’évaluation, les soins et le suivi de leur rééducation."
+    }
+  },
+  "gallery": {
+    "title": "Le cabinet en images",
+    "text": "Les photos du cabinet seront bientôt publiées ici. Ces illustrations indiquent les espaces qui seront présentés.",
+    "textReady": "Découvrez les espaces où nous vous recevons.",
+    "photoSoon": "Photo à venir",
+    "view": "Agrandir",
+    "prev": "Image précédente",
+    "next": "Image suivante",
+    "reception": {
+      "title": "Accueil",
+      "text": "L’espace où l’équipe vous reçoit."
+    },
+    "treatment": {
+      "title": "Espace de soins",
+      "text": "Les salles de séance."
+    },
+    "equipment": {
+      "title": "Matériel de rééducation",
+      "text": "L’espace consacré au mouvement."
+    },
+    "care": {
+      "title": "Prise en charge",
+      "text": "Le travail avec les patients."
+    }
+  },
+  "testimonials": {
+    "title": "La parole aux patients",
+    "emptyTitle": "Votre avis peut être le premier publié ici.",
+    "emptyText": "Nous ne publions que des avis authentiques, avec l’accord des patients. Vous avez été suivi au cabinet ? Partagez votre expérience sur notre page Facebook."
+  },
+  "faqSection": {
+    "title": "Vos questions, nos réponses",
+    "text": "L’essentiel à savoir avant votre première visite.",
+    "all": "Voir toutes les questions",
+    "search": "Rechercher une question",
+    "placeholder": "Ex. : ordonnance, horaires, vêtements",
+    "results": "{count, plural, =0 {Aucune question trouvée} one {# question} other {# questions}}",
+    "empty": "Aucune question ne correspond. Essayez un autre mot ou écrivez au cabinet sur WhatsApp.",
+    "clear": "Effacer la recherche",
+    "allCategories": "Toutes",
+    "appointments": "Rendez-vous et horaires",
+    "sessions": "Déroulement des séances",
+    "practical": "Informations pratiques"
+  },
+  "final": {
+    "title": "Votre mobilité commence ici.",
+    "text": "Prenez contact avec notre équipe et découvrez une prise en charge adaptée à vos besoins.",
+    "note": "Le rendez-vous est confirmé par l’équipe en réponse à votre message."
+  },
+  "footer": {
+    "about": "Kinésithérapie, ostéopathie, rééducation et massage thérapeutique à Chlef.",
+    "navigation": "Navigation",
+    "services": "Services",
+    "contact": "Contact",
+    "language": "Langue",
+    "legal": "Informations légales",
+    "privacy": "Confidentialité",
+    "notice": "Mentions légales",
+    "cookies": "Cookies",
+    "terms": "Conditions d’utilisation",
+    "photos": "Photographies d’illustration. Elles ne représentent pas le cabinet.",
+    "rights": "© {year} Cabinet El-Firdaous"
+  },
+  "about": {
+    "title": "Un cabinet tourné vers le mouvement",
+    "lead": "Le Cabinet El-Firdaous accueille à Chlef les personnes qui souhaitent bouger avec plus d’aisance, après une douleur, une blessure ou une maladie.",
+    "imageAlt": "Un kinésithérapeute examine le haut du dos d’un patient",
+    "missionTitle": "Notre mission",
+    "mission": "Aider chaque patient à retrouver les gestes qui comptent pour lui, avec des soins adaptés et des explications claires.",
+    "valuesTitle": "Ce qui guide notre travail",
+    "v1": {
+      "title": "Écouter",
+      "text": "Votre récit est le point de départ de la prise en charge."
+    },
+    "v2": {
+      "title": "Expliquer",
+      "text": "Vous savez ce qui est fait, et pourquoi."
+    },
+    "v3": {
+      "title": "Respecter",
+      "text": "Votre pudeur, votre rythme et vos limites sont pris en compte."
+    },
+    "v4": {
+      "title": "Rester honnête",
+      "text": "Nous ne promettons pas de résultat. Nous vous orientons vers un médecin si nécessaire."
+    },
+    "philosophyTitle": "Notre façon de soigner",
+    "philosophy1": "Un soin ne se résume pas à une technique. La même douleur ne se vit pas de la même manière selon le métier, l’âge ou les habitudes. C’est pourquoi l’évaluation occupe une place centrale.",
+    "philosophy2": "Le travail manuel et le mouvement se complètent. Peu à peu, vous apprenez aussi à prendre soin de la zone fragile entre les séances.",
+    "philosophyAlt": "Une praticienne accompagne le mouvement du bras d’une patiente",
+    "environmentTitle": "Un cadre professionnel et respectueux",
+    "environment": "Pour le confort de chacun, les femmes et les hommes sont reçus des jours différents. Les séances se déroulent dans un espace dédié aux soins."
+  },
+  "servicesPage": {
+    "title": "Des soins pour bouger mieux",
+    "lead": "Découvrez les spécialités du Cabinet El-Firdaous. Si vous hésitez, écrivez-nous : l’équipe vous orientera."
+  },
+  "servicePage": {
+    "needs": "Dans quels cas consulter ?",
+    "needsNote": "Cette liste est indicative. Seule une évaluation permet de savoir si ce soin vous convient.",
+    "objectives": "Les objectifs du soin",
+    "session": "Comment se déroule une séance ?",
+    "techniques": "Quelles techniques sont utilisées ?",
+    "techniquesText": "Elles sont choisies après l’évaluation et expliquées avant d’être appliquées. Pour une question sur une technique précise, contactez le cabinet.",
+    "faq": "Questions sur ce soin",
+    "related": "Autres soins du cabinet"
+  },
+  "teamPage": {
+    "title": "Les praticiens du cabinet",
+    "lead": "Faites connaissance avec les masseurs-kinésithérapeutes qui vous reçoivent.",
+    "scheduleNote": "Pour savoir quel praticien vous recevra, posez la question lors de votre demande de rendez-vous."
+  },
+  "tipsPage": {
+    "title": "Conseils et exercices",
+    "lead": "Des repères simples pour comprendre votre corps et bouger au quotidien.",
+    "disclaimer": "Ces conseils sont généraux. Ils ne remplacent ni un diagnostic, ni un programme de rééducation personnalisé. En cas de douleur, demandez un avis professionnel.",
+    "read": "Lire l’article",
+    "related": "À lire ensuite",
+    "service": "Soin en rapport",
+    "back": "Tous les conseils"
+  },
+  "faqPage": {
+    "title": "Questions fréquentes",
+    "lead": "Recherchez une question ou parcourez les thèmes."
+  },
+  "contactPage": {
+    "title": "Contactez le cabinet",
+    "lead": "WhatsApp est le moyen le plus simple pour demander un rendez-vous. Vous pouvez aussi appeler ou passer au cabinet.",
+    "phones": "Téléphone",
+    "whatsappNumber": "Téléphone et WhatsApp",
+    "address": "Adresse",
+    "map": "Plan d’accès",
+    "mapText": "La carte est fournie par Google et peut déposer des cookies.",
+    "mapShow": "Afficher la carte",
+    "mapTitle": "Carte Google Maps du Cabinet El-Firdaous à Chlef",
+    "social": "Facebook"
+  },
+  "contactForm": {
+    "title": "Une question ?",
+    "text": "Ce formulaire prépare un message WhatsApp que vous pourrez relire avant de l’envoyer. Pour un rendez-vous, utilisez plutôt le bouton dédié.",
+    "name": "Votre nom",
+    "subject": "Sujet",
+    "subjects": {
+      "services": "Question sur un soin",
+      "hours": "Horaires et accès",
+      "documents": "Documents à apporter",
+      "other": "Autre question"
+    },
+    "message": "Votre message",
+    "privacy": "N’indiquez pas de détails médicaux. Aucune donnée n’est enregistrée par ce site.",
+    "submit": "Continuer sur WhatsApp",
+    "errorName": "Indiquez votre nom.",
+    "errorMessage": "Écrivez votre question (10 caractères minimum).",
+    "opened": "WhatsApp s’est ouvert dans un nouvel onglet. Envoyez-y le message pour qu’il parvienne au cabinet.",
+    "template": "Bonjour, je m’appelle {name}.\nSujet : {subject}\n\n{message}"
+  },
+  "consent": {
+    "title": "Vos préférences de cookies",
+    "text": "Les éléments nécessaires mémorisent vos choix. La carte Google et la mesure d’audience restent désactivées sans votre accord.",
+    "accept": "Tout accepter",
+    "reject": "Refuser les cookies facultatifs",
+    "customize": "Personnaliser",
+    "save": "Enregistrer mes choix",
+    "policy": "Politique relative aux cookies",
+    "necessary": "Nécessaires",
+    "necessaryText": "Thème et choix de cookies. Toujours actifs.",
+    "map": "Carte Google Maps",
+    "mapText": "Affiche le plan d’accès sur la page Contact.",
+    "analytics": "Mesure d’audience",
+    "analyticsText": "Compte les visites, si l’outil est activé par le cabinet.",
+    "manage": "Gérer les cookies"
+  },
+  "legalPage": {
+    "toConfirm": "À compléter avant publication"
+  },
+  "notFound": {
+    "title": "Cette page n’existe pas",
+    "text": "L’adresse est peut-être incorrecte ou la page a été déplacée.",
+    "home": "Retour à l’accueil"
+  },
+  "meta": {
+    "home": {
+      "title": "Kinésithérapeute à Chlef | Cabinet El-Firdaous",
+      "description": "Cabinet de kinésithérapie à Chlef : physiothérapie, ostéopathie, rééducation fonctionnelle et massage thérapeutique. Journées femmes et hommes. Rendez-vous sur WhatsApp."
+    },
+    "about": {
+      "title": "À propos du cabinet",
+      "description": "Découvrez le Cabinet El-Firdaous à Chlef : notre mission, notre façon de soigner et un cadre respectueux, avec des journées séparées pour les femmes et les hommes."
+    },
+    "services": {
+      "title": "Services de kinésithérapie et rééducation à Chlef",
+      "description": "Kinésithérapie, ostéopathie, rééducation sportive, massages, rééducation rhumatismale et neurologique : les soins du Cabinet El-Firdaous à Chlef."
+    },
+    "team": {
+      "title": "Nos kinésithérapeutes à Chlef",
+      "description": "EL-ABASSI Moussa et SEHOUADJ Khadidja, masseurs-kinésithérapeutes au Cabinet El-Firdaous, Cité Bensouna à Chlef."
+    },
+    "tips": {
+      "title": "Conseils et exercices",
+      "description": "Posture, dos, mobilité, récupération sportive, étirements : les conseils du Cabinet El-Firdaous pour bouger mieux au quotidien."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "description": "Rendez-vous, ordonnance, première séance, tenue, journées femmes et hommes : les réponses du cabinet de kinésithérapie El-Firdaous à Chlef."
+    },
+    "contact": {
+      "title": "Contact, horaires et accès",
+      "description": "Contactez le Cabinet El-Firdaous à Chlef : 0554 16 79 02, WhatsApp, Cité Bensouna près de l’Hôpital des Sœurs Bedj. Ouvert du samedi au jeudi."
+    }
+  }
+}
