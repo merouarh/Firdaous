@@ -141,8 +141,8 @@ html.theme-fade, html.theme-fade *, html.theme-fade *::before, html.theme-fade *
 @property --hy { syntax: "<percentage>"; inherits: false; initial-value: 40%; }
 .figure-layer {
   position: absolute; inset: 0;
-  -webkit-mask: url("/body-map.svg") center / 100% 100% no-repeat;
-  mask: url("/body-map.svg") center / 100% 100% no-repeat;
+  -webkit-mask: url("../assets/body-map.svg") center / 100% 100% no-repeat;
+  mask: url("../assets/body-map.svg") center / 100% 100% no-repeat;
 }
 .figure-base { background: var(--figure); }
 .figure-glow {

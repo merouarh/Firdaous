@@ -58,7 +58,7 @@ export default async function ArticlePage({ params }: Props) {
         <div className="mb-10 flex flex-wrap items-end justify-between gap-4"><p className="h2 font-semibold">{t("related")}</p><TextLink href="/conseils">{t("back")}</TextLink></div>
         <ul className="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">{related.map((r, i) => <li key={r} className={i === 2 ? "sm:max-lg:hidden" : ""}><ArticleCard slug={r} /></li>)}</ul>
       </div></section>
-      <JsonLd data={{ "@type": "Article", headline: a.title, description: a.metaDescription, inLanguage: locale, image: siteUrl + image.src, mainEntityOfPage: absoluteUrl(locale, `/conseils/${slug}`), author: { "@id": `${siteUrl}/#clinic` }, publisher: { "@id": `${siteUrl}/#clinic` } }} />
+      <JsonLd data={{ "@type": "Article", headline: a.title, description: a.metaDescription, inLanguage: locale, image: new URL(image.src, siteUrl).href, mainEntityOfPage: absoluteUrl(locale, `/conseils/${slug}`), author: { "@id": `${siteUrl}/#clinic` }, publisher: { "@id": `${siteUrl}/#clinic` } }} />
     </>
   );
 }

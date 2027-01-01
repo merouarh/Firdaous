@@ -4,6 +4,9 @@ import { routing, type Locale } from "@/i18n/routing";
 
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
 
+/** Folder the site is served from ("/Firdaous" on GitHub Pages), empty on its own domain. Already part of siteUrl. */
+export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const absoluteUrl = (locale: Locale, path: string) => {
   const p = getPathname({ href: path, locale });
   return siteUrl + (p === "/" ? "" : p);

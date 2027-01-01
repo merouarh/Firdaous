@@ -16,7 +16,7 @@ export function LanguageLinks({ itemClassName = "", onNavigate }: { itemClassNam
     <>
       {routing.locales.map((l) => (
         <li key={l}>
-          <a href={getPathname({ href: pathname, locale: l })} hrefLang={l} lang={l} aria-current={l === locale ? "true" : undefined} onClick={onNavigate} className={`flex min-h-11 items-center gap-3 rounded-2xl px-3 font-medium transition-colors hover:bg-surface ${l === locale ? "text-link" : ""} ${itemClassName}`}>
+          <a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${getPathname({ href: pathname, locale: l })}`} hrefLang={l} lang={l} aria-current={l === locale ? "true" : undefined} onClick={onNavigate} className={`flex min-h-11 items-center gap-3 rounded-2xl px-3 font-medium transition-colors hover:bg-surface ${l === locale ? "text-link" : ""} ${itemClassName}`}>
             <Flag locale={l} />
             <span className={l === "ar" ? "font-[family-name:var(--font-cairo)]" : ""}>{languageNames[l]}</span>
             {l === locale && <Check className="ms-auto size-4" aria-hidden />}

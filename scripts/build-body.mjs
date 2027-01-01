@@ -2,7 +2,7 @@
  * Generates the contour figure used by the body map.
  * A human volume is modelled with smooth-blended primitives, cut into
  * horizontal slices, then projected with hidden lines removed.
- * Output: public/body-map.svg (used as a CSS mask) and src/data/body-points.json
+ * Output: src/assets/body-map.svg (used as a CSS mask) and src/data/body-points.json
  */
 import { writeFileSync } from "node:fs";
 
@@ -108,7 +108,7 @@ slices.forEach((loops, k) => {
     flush();
   }
 });
-writeFileSync(new URL("../public/body-map.svg", import.meta.url), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><path fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" d="${d}"/></svg>`);
+writeFileSync(new URL("../src/assets/body-map.svg", import.meta.url), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><path fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" d="${d}"/></svg>`);
 
 const joints = { neck: [0, 150, 5], shoulder: [-20, 139, 5], back: [0, 113, 9], elbow: [28.5, 105, 4], wrist: [-33.5, 86, 7], hip: [14, 92, 7], knee: [-10.5, 50, 7], ankle: [11.3, 11, 2], foot: [-13, 4, 10] };
 const points = Object.fromEntries(Object.entries(joints).map(([k, p]) => { const [x, y] = fx(project(p)); return [k, { x: +((x / W) * 100).toFixed(1), y: +((y / H) * 100).toFixed(1) }]; }));
